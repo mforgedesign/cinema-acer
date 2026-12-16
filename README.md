@@ -1,5 +1,7 @@
 # Cinema Acer · Community
 
+[Historical builds · Histórico de versões](HISTORY.md)
+
 Minecraft cinema client with synchronized seating and video playback.
 
 Cliente de cinema no Minecraft. Serviços de mídia e salas e bibliotecas nativas não incluídos.
